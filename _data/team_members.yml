@@ -47,6 +47,16 @@
   education3: M.Sc. in Microelectronics and Computer Systems, Democritus University of Thrace, Greece
   education4: Diploma in Electrical and Computer Engineering, Democritus University of Thrace, Greece
 
+- name: Seyed Mohammad Azimi-Abarghouyi
+  photo: mohammad.jpg
+  info: Tenure Track Assistant Professor
+  email: smaa@es.aau.dk
+  number_educ: 4
+  education1: Senior Researcher, Chalmers University of Technology, Sweden
+  education2: Senior Researcher and Postdoctoral Fellow, KTH Royal Institute of Technology, Sweden
+  education3: Ph.D. in Electrical Engineering, Sharif University of Technology, Iran
+  education4: M.Sc. in Electrical Engineering, Sharif University of Technology, Iran
+
 - name: Rana Walied Ahmad
   photo: rwah.jpg
   info: Postdoctoral Researcher. Research interests - Memristive Devices, Physics-Based Compact Modeling, Neuromorphic Computing and In-Memory Computing.
