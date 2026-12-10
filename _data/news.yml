@@ -12,6 +12,21 @@
 #   excerpt:
 
 - date: 13. August 2026
+  title: "Paper accepted at INFOCOM 2027 (17% acceptance rate)"
+  url: "https://lnkd.in/p/epFDAyuM"
+  author: "Yan K. Tun, Sokol Kosta, Cedomir Stefanovic"
+  image: infocom-paper-2027.png
+  excerpt:
+    "We are pleased to share that our paper titled “METEOR: Multi-Class Traffic Engineering for Orbital Computing and Routing” has been accepted at IEEE INFOCOM 2027. This year, #IEEE #INFOCOM received 2388 submissions and accepted 400 papers (an acceptance rate of 16.7%). The full paper and code will be available soon. 
+    <br>
+    We are more than proud that the first author, “Sam,” was a student in Yan's “AI and Advanced Machine Learning” course in the 2nd semester of the Master's in Computer Engineering program at Aalborg University (Copenhagen Campus). 
+    <br>
+    Thus, if you are eager to be trained to become a researcher, to solve real-world problems, to go beyond the courses, and to write an A* conference paper, we are waiting for your application.
+    <br>
+    Check our Master's program below: https://www.en.aau.dk/education/master/computer-engineering-cph#2nd-semester
+    "
+
+- date: 13. August 2026
   title: "Real-time Stream Data Analysis for Offshore Wind Turbine Monitoring"
   url: ""
   author: "R. J. Indrayanto, S. Kosta"
